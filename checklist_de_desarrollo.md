@@ -34,7 +34,7 @@ Esta checklist detalla los pasos para construir la API desde cero hasta dejarla 
 - [ ] Mapear excepciones a códigos HTTP estándar (400 Bad Request, 404 Not Found, 409 Conflict).
 
 ## Fase 6: Lógica de Negocio (Capa Service)
-- [ ] Crear `TournamentService` para el CRUD básico de torneos.
+- [ ] Crear `CreateTournamentService` para el CRUD básico de torneos.
 - [ ] Crear `TournamentSchedulerService` para alojar el algoritmo principal.
 - [ ] Implementar validación de disponibilidad de canchas.
 - [ ] Implementar la generación del calendario asegurando transaccionalidad (`@Transactional`).
